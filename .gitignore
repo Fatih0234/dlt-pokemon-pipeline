@@ -1,0 +1,8 @@
+.DS_Store
+.venv/
+__pycache__/
+*.pyc
+
+# dlt local state and pipeline artifacts
+.dlt/
+*.duckdb
